@@ -38,21 +38,33 @@ A premium, feature-rich macOS-style new tab Chrome Extension built with **React*
 
 ---
 
-## 🛠️ How to Install (Unpacked Extension)
+## 🛠️ How to Install in Chrome Developer Mode
 
-Since this extension is open-source, you can run the optimized build directly in your browser:
+Since this extension is open-source, you can add it directly to Google Chrome (or any Chromium browser like Edge, Brave, or Opera) using Developer Mode. Follow these simple steps:
 
-1. **Download the Release**:
-   - Download the latest compiled folder or zip from the **Releases** section of this repository.
-   - Extract the `.zip` file if you downloaded the archive.
-2. **Open Extensions Page**:
-   - In Chrome/Edge/Brave, navigate to: `chrome://extensions/`.
-3. **Enable Developer Mode**:
-   - Toggle the **Developer mode** switch in the top-right corner.
-4. **Load the Extension**:
-   - Click the **Load unpacked** button in the top-left corner.
-   - Select the extracted `mac-the-tab-release` folder.
-5. **Open a New Tab** and enjoy!
+### 1. Download & Extract the Extension
+* Click on the **Releases** section on the right side of this repository page.
+* Download the `mac-the-tab-release.zip` file.
+* Extract (unzip) the file somewhere on your computer (e.g., your Documents folder). You should see a folder named `mac-the-tab-release` containing `manifest.json`, `index.html`, `assets`, etc.
+
+### 2. Open the Chrome Extensions Page
+* Open Google Chrome.
+* In the address bar, type `chrome://extensions/` and press **Enter**.
+* Alternatively, click the puzzle piece icon (Extensions menu) in the top-right corner of Chrome and select **Manage Extensions**.
+
+### 3. Enable Developer Mode
+* Look at the top-right corner of the Extensions page.
+* Toggle the switch next to **Developer mode** to the **ON** position. 
+* *(Enabling this will reveal three new buttons: "Load unpacked", "Pack extension", and "Update" in the top-left).*
+
+### 4. Load the Unpacked Extension
+* Click the **Load unpacked** button in the top-left corner.
+* Browse your computer, select the extracted **`mac-the-tab-release`** folder, and click **Select Folder** (or **Open**).
+
+### 5. Verify & Set as New Tab
+* The extension is now loaded! 
+* Open a new browser tab. Chrome will ask you to confirm: click **Keep it** to set Mac the tab as your default new tab page.
+* Enjoy your new macOS-style layout! 🖥️✨
 
 ---
 
