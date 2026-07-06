@@ -6,11 +6,17 @@ A premium, feature-rich macOS-style new tab Chrome Extension built with **React*
 
 ## 📸 Previews
 
-### Light & Dark Themes with Sleek Widget Grid
-![Mac the Tab Preview 1](screenshots/preview1.png)
+### 🖥️ Desktop Interface & Spotlight Search
+![Mac the Tab Desktop](screenshots/desktop.png)
 
-### Control Center & Dynamic Wallpapers
-![Mac the Tab Preview 2](screenshots/preview2.png)
+### 🎛️ Customize Draggable Widgets
+![Mac the Tab Widgets](screenshots/widgets.png)
+
+### 🎨 Pre-Installed & Custom Wallpapers
+![Mac the Tab Appearance](screenshots/appearance.png)
+
+### 🚀 Chrome App Launchpad
+![Mac the Tab Launchpad](screenshots/launchpad.png)
 
 ---
 
