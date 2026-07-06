@@ -1,0 +1,17 @@
+{
+  "name": "Mac the tab",
+  "version": "1.0",
+  "manifest_version": 3,
+  "description": "A macOS style new tab page.",
+
+  "icons": {
+    "16": "favicon.png",
+    "48": "favicon.png",
+    "128": "logo.png"
+  },
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "permissions": ["storage", "unlimitedStorage", "topSites", "tabs", "scripting", "history"],
+  "host_permissions": ["<all_urls>", "*://*/*", "https://*.youtube.com/*"]
+}
